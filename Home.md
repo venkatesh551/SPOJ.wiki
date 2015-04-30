@@ -11,4 +11,8 @@ Pursue excellence and success will follow.
 * Read all the match editorials to make sure you understand them, 
 * Code the solutions in the practice rooms to problems you didn't get during the SRM, and 
 * Code Better solutions if you discover them in the match editorials or through talking to other coders. 
+* Believe in yourself and do the best that you can. Don't worry too much about rank or color, it does not matter much in real world :)
+* Open harder problems (D, E div 1) and think about them in very early stages of contest.
+* A lack of confidence in one's own intellectual abilities can have a strong negative effect on one's ability to learn difficult concepts, or even concepts that are simply reputed to be difficult.
+
 
