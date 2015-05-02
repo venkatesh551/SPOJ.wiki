@@ -3,7 +3,7 @@ Welcome to the SPOJ wiki!
 # How to Become a RED coder:
 Pursue excellence and success will follow.
 
-* The most important quality of a programmer is **abstract thinking**.
+* The most important quality of a programmer is **abstract thinking**. More often than not, programs use abstract concepts rather than concrete ones. Being able to think in an abstract way is the thing you have to practice the most.
 * A skilled programmer should read a lot of other people's code and figure out what's good about it.
 * Make sure you have a solid knowledge of the theory behind most common algorithms and data structures.
 * Problem solving skills will increased the most after reading theory (e.g. Topcoder tutorials) rather than just solving lots of problems.
