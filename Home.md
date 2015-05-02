@@ -14,5 +14,13 @@ Pursue excellence and success will follow.
 * Believe in yourself and do the best that you can. Don't worry too much about rank or color, it does not matter much in real world :)
 * Open harder problems (D, E div 1) and think about them in very early stages of contest.
 * A lack of confidence in one's own intellectual abilities can have a strong negative effect on one's ability to learn difficult concepts, or even concepts that are simply reputed to be difficult.
+* You should read up on algorithms.  
+Read CLRS.
+Read TAoCP. Read Sedgewick's Algorithms. Read DSGT  
+**You will never get anywhere without a solid theoretical foundation**. Solve problems on other sites. (CC, CF, HR, HE, UVA)  
+Do the USACO training pages; nothing compares to it. Do the monthly USACO contests.   
+Solve ACM problems.   
+Solve SPOJ problems.  
+Solve IOI problems.  
 
 
